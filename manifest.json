@@ -2,7 +2,7 @@
   "name": "わすれもの チェッカー",
   "short_name": "わすれもの",
   "description": "小学生のための忘れ物チェックアプリ",
-  "start_url": "/",
+  "start_url": "/wasuremono-checker/",
   "display": "standalone",
   "background_color": "#fff9e6",
   "theme_color": "#6c5ce7",
